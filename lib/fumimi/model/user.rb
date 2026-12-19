@@ -10,7 +10,7 @@ class Fumimi::Model::User < Fumimi::Model
     APPROVER = 37
     MODERATOR = 40
     ADMIN = 50
-    OWNER = 60
+    SUPERADMIN = 60
   end
 
   LEVEL_MAP = Levels.constants.to_h do |c|
@@ -55,7 +55,7 @@ class Fumimi::Model::User < Fumimi::Model
       Fumimi::Colors::PURPLE
     in "Moderator"
       Fumimi::Colors::GREEN
-    in "Admin" | "Owner"
+    in "Admin" | "Superadmin"
       Fumimi::Colors::RED
     else
       nil
